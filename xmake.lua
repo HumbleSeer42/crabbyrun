@@ -4,7 +4,7 @@ add_requires("raylib")
 
 target("crabbyrun")
     set_kind("binary")
-    add_files("src/*.cpp")
+    add_files("src/*.c")
     add_packages("raylib")
 
 --
